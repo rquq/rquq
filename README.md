@@ -1,15 +1,29 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Dương Đăng Quang (@rquq) — UIT VNUHCM Computer Science Honors" src="./assets/hero-dark.svg" width="98%" /></picture></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" /><img alt="Dương Đăng Quang (@rquq) — CS Honors, UIT VNUHCM" src="./assets/header-dark.svg" width="100%" /></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img alt="" src="./assets/divider-dark.svg" width="98%" /></picture></p>
+Undergraduate in Computer Science (Honors) at UIT — VNUHCM, focusing on natural language processing, machine learning, and competitive programming.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-vlsp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-vlsp-light.svg" /><img alt="VLSP 2026 GECC: 2nd Constrained and 3rd Unconstrained (0.5806 combined score)" src="./assets/bento-vlsp-dark.svg" width="273" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-voi-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-voi-light.svg" /><img alt="VOI: 2x Third Prize (2024 and 2025)" src="./assets/bento-voi-dark.svg" width="273" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-uit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-uit-light.svg" /><img alt="Education: UIT VNUHCM Undergraduate CS Honors (2025-2028)" src="./assets/bento-uit-dark.svg" width="273" /></picture></p>
+### Honors & Education
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-core-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-core-light.svg" /><img alt="Languages and OS: Python, C++, Java, Linux" src="./assets/stack-core-dark.svg" width="411" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-ai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-ai-light.svg" /><img alt="AI and Tooling: PyTorch, Hugging Face, Jupyter, Git" src="./assets/stack-ai-dark.svg" width="411" /></picture></p>
+- **VLSP 2026 — Vietnamese Grammatical Error Correction ([GECC_VLSP_26](https://github.com/rquq/GECC_VLSP_26)):** 2nd place (constrained) and 3rd place (unconstrained) with a single submission — `0.5806` combined score.
+- **Vietnam Olympiad in Informatics (VOI):** Third Prize (2024, 2025).
+- **University of Information Technology — VNUHCM:** Undergraduate, Computer Science (Honors), 2025–2028.
+- **Ly Tu Trong High School for the Gifted (Can Tho):** 2022–2025.
 
-<p align="center"><a href="https://github.com/rquq/GECC_VLSP_26"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-vlsp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-vlsp-light.svg" /><img alt="GECC_VLSP_26 — Hierarchical 7B LoRA ensemble for Vietnamese GEC" src="./assets/project-vlsp-dark.svg" width="411" /></picture></a> <a href="https://github.com/rquq/tower-defense-2d-pygame"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-td-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-td-light.svg" /><img alt="tower-defense-2d-pygame — 2D tactical tower defense in Python and Pygame" src="./assets/project-td-dark.svg" width="411" /></picture></a></p>
+### Selected Projects
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-activity-light.svg" /><img alt="GitHub Pulse — rolling year contribution spectrum" src="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-activity-dark.svg" width="411" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-langs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-langs-light.svg" /><img alt="Language Prism — original non-archived public repos" src="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-langs-dark.svg" width="411" /></picture></p>
+- **[GECC_VLSP_26](https://github.com/rquq/GECC_VLSP_26)** — Hierarchical LoRA ensemble (Qwen2.5-7B, Sailor-7B, Mistral-7B; 1:1:2 soft voting) with a separate Qwen2.5-7B corrector for Vietnamese grammatical error correction. (`Python`, `PyTorch`, `Hugging Face`)
+- **[tower-defense-2d-pygame](https://github.com/rquq/tower-defense-2d-pygame)** — 2D tactical tower defense with adjacency buffs, elemental gems, spatial hashing, BFS pathing, and object-pooled particles (60 FPS at 1080p). (`Python`, `Pygame`)
+- **[CryptoHackOrgSolutions](https://github.com/rquq/CryptoHackOrgSolutions)** — Solutions across General, Mathematics, Symmetric Ciphers, RSA, and Diffie-Hellman. (`Python`, `Jupyter`)
 
-<p align="center"><a href="mailto:25521516@gm.uit.edu.vn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email: 25521516@gm.uit.edu.vn" src="./assets/btn-email-dark.svg" height="64" /></picture></a></p>
+### Tech Stack
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img alt="Day by day" src="./assets/footer-dark.svg" width="98%" /></picture></p>
+- **Languages:** `Python` · `C++` · `Java`
+- **ML & Tools:** `PyTorch` · `Hugging Face` · `Jupyter` · `Linux` · `Git`
+
+### Activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-light.svg" /><img alt="GitHub activity and language breakdown for rquq" src="https://raw.githubusercontent.com/rquq/rquq/pulse-data/pulse-dark.svg" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/astral-express-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/astral-express-light.svg" /><img alt="Pixel-art Astral Express" src="./assets/astral-express-dark.svg" width="100%" /></picture>
+
+<sub>Ho Chi Minh City · <a href="mailto:25521516@gm.uit.edu.vn">25521516@gm.uit.edu.vn</a> · day by day</sub>

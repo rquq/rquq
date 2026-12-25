@@ -41,11 +41,10 @@ jobs:
             git checkout --orphan pulse-data
             git rm -rf . >/dev/null 2>&1 || true
           fi
-          cp /tmp/pulse-out/pulse-activity-dark.svg ./pulse-activity-dark.svg
-          cp /tmp/pulse-out/pulse-activity-light.svg ./pulse-activity-light.svg
-          cp /tmp/pulse-out/pulse-langs-dark.svg ./pulse-langs-dark.svg
-          cp /tmp/pulse-out/pulse-langs-light.svg ./pulse-langs-light.svg
-          git add pulse-activity-dark.svg pulse-activity-light.svg pulse-langs-dark.svg pulse-langs-light.svg
+          git rm -f --ignore-unmatch pulse-activity-dark.svg pulse-activity-light.svg pulse-langs-dark.svg pulse-langs-light.svg >/dev/null 2>&1 || true
+          cp /tmp/pulse-out/pulse-dark.svg ./pulse-dark.svg
+          cp /tmp/pulse-out/pulse-light.svg ./pulse-light.svg
+          git add pulse-dark.svg pulse-light.svg
           if git diff --cached --quiet; then
             echo "No changes to pulse SVGs."
             exit 0
