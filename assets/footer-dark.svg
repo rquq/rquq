@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="Aurora wave footer — day by day">
+  <title>Aurora wave footer — day by day</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes driftA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(22px, -14px) scale(1.06); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-20px, 14px) scale(1.05); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.96; transform: scale(1) rotate(0deg); }
+      50% { opacity: 0.45; transform: scale(0.76) rotate(10deg); }
+    }
+    @keyframes floatCrystal {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes facetFlash {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.56; }
+    }
+    @keyframes orbitGlow {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -1200; }
+    }
+    @keyframes orbitHead {
+      0% { stroke-dashoffset: -78; }
+      100% { stroke-dashoffset: -1278; }
+    }
+    @keyframes orbitTail {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -1200; }
+    }
+    @keyframes sheenSweep {
+      0% { transform: translateX(-280px) skewX(-22deg); opacity: 0; }
+      12% { opacity: 1; }
+      48% { opacity: 1; }
+      60%, 100% { transform: translateX(1080px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes waveShift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-24px); }
+    }
+    .drift-a { animation: driftA 12s ease-in-out infinite; }
+    .drift-b { animation: driftB 14s ease-in-out infinite; }
+    .twinkle { animation: twinkle 3.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .float-crystal { animation: floatCrystal 5.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .facet-flash { animation: facetFlash 3.8s ease-in-out infinite; }
+    .orbit-beam { animation: orbitGlow 9s linear infinite; }
+    .orbit-head { animation: orbitHead 9s linear infinite; }
+    .orbit-tail { animation: orbitTail 9s linear infinite; }
+    .sheen { opacity: 0; animation: sheenSweep 7.2s ease-in-out infinite; }
+    .wave-anim { animation: waveShift 10s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .drift-a, .drift-b, .twinkle, .float-crystal, .facet-flash, .orbit-beam, .orbit-head, .orbit-tail, .sheen, .wave-anim {
+        animation: none !important;
+      }
+      .sheen { opacity: 0 !important; }
+    }
+    
+  </style>
+  <defs>
+    <clipPath id="ftClip"><rect x="2" y="0" width="896" height="110" rx="22"/></clipPath>
+    <linearGradient id="wave1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="35%" stop-color="#3b82f6"/>
+      <stop offset="68%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+    <linearGradient id="wave2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
+      <stop offset="0%" stop-color="#2ef2a5"/>
+      <stop offset="48%" stop-color="#00f5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="wave3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#ff2e93"/>
+      <stop offset="100%" stop-color="#ff6b4a"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#ftClip)">
+    <g class="wave-anim">
+      <path d="M -40 58 C 120 20, 290 86, 470 46 C 650 10, 800 78, 960 36 L 960 124 L -40 124 Z" fill="url(#wave1)" opacity="0.62"/>
+      <path d="M -40 58 C 120 20, 290 86, 470 46 C 650 10, 800 78, 960 36" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.45"/>
+    </g>
+    <g class="wave-anim" style="animation-delay:-3s">
+      <path d="M -40 74 C 160 38, 340 94, 530 56 C 710 22, 830 84, 960 52 L 960 124 L -40 124 Z" fill="url(#wave2)" opacity="0.44"/>
+      <path d="M -40 74 C 160 38, 340 94, 530 56 C 710 22, 830 84, 960 52" fill="none" stroke="#00f5ff" stroke-width="1.4" opacity="0.58"/>
+    </g>
+    <path d="M -20 88 C 190 58, 390 102, 590 70 C 750 48, 845 92, 940 72 L 940 124 L -20 124 Z" fill="url(#wave3)" opacity="0.34"/>
+    <path d="M -20 88 C 190 58, 390 102, 590 70 C 750 48, 845 92, 940 72" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.36"/>
+    <path d="M 78.0 21.8 Q 78.5 27.5 84.2 28.0 Q 78.5 28.5 78.0 34.2 Q 77.5 28.5 71.8 28.0 Q 77.5 27.5 78.0 21.8 Z" fill="#00f5ff" opacity="0.9"/><path d="M 214.0 13.4 Q 214.4 17.6 218.6 18.0 Q 214.4 18.4 214.0 22.6 Q 213.6 18.4 209.4 18.0 Q 213.6 17.6 214.0 13.4 Z" fill="#ff2e93" opacity="0.9"/><path d="M 356.0 26.6 Q 356.4 31.6 361.4 32.0 Q 356.4 32.4 356.0 37.4 Q 355.6 32.4 350.6 32.0 Q 355.6 31.6 356.0 26.6 Z" fill="#a855f7" opacity="0.9"/><path d="M 554.0 18.2 Q 554.5 23.5 559.8 24.0 Q 554.5 24.5 554.0 29.8 Q 553.5 24.5 548.2 24.0 Q 553.5 23.5 554.0 18.2 Z" fill="#2ef2a5" opacity="0.9"/><path d="M 706.0 15.2 Q 706.4 19.6 710.8 20.0 Q 706.4 20.4 706.0 24.8 Q 705.6 20.4 701.2 20.0 Q 705.6 19.6 706.0 15.2 Z" fill="#ffd166" opacity="0.9"/><path d="M 824.0 27.8 Q 824.5 33.5 830.2 34.0 Q 824.5 34.5 824.0 40.2 Q 823.5 34.5 817.8 34.0 Q 823.5 33.5 824.0 27.8 Z" fill="#ff6b4a" opacity="0.9"/>
+    <rect x="364" y="59" width="172" height="29" rx="14.5" fill="#090d1c" fill-opacity="0.56" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.1"/>
+    <text x="450" y="78" text-anchor="middle" class="mono" font-size="11.8" font-weight="800" letter-spacing="2.4" fill="#ffffff">✦  DAY BY DAY  ✦</text>
+  </g>
+
+</svg>
