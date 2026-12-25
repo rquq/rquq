@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 218" width="416" height="218" role="img" aria-label="GitHub Pulse: 148 contributions, 7 original repos, busiest day 22">
+  <title>GitHub Pulse: 148 contributions, 7 original repos, busiest day 22</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes driftA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(22px, -14px) scale(1.06); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-20px, 14px) scale(1.05); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.96; transform: scale(1) rotate(0deg); }
+      50% { opacity: 0.45; transform: scale(0.76) rotate(10deg); }
+    }
+    @keyframes floatCrystal {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes facetFlash {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.56; }
+    }
+    @keyframes orbitGlow {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -1200; }
+    }
+    @keyframes orbitHead {
+      0% { stroke-dashoffset: -78; }
+      100% { stroke-dashoffset: -1278; }
+    }
+    @keyframes orbitTail {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -1200; }
+    }
+    @keyframes sheenSweep {
+      0% { transform: translateX(-280px) skewX(-22deg); opacity: 0; }
+      12% { opacity: 1; }
+      48% { opacity: 1; }
+      60%, 100% { transform: translateX(1080px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes waveShift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-24px); }
+    }
+    .drift-a { animation: driftA 12s ease-in-out infinite; }
+    .drift-b { animation: driftB 14s ease-in-out infinite; }
+    .twinkle { animation: twinkle 3.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .float-crystal { animation: floatCrystal 5.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .facet-flash { animation: facetFlash 3.8s ease-in-out infinite; }
+    .orbit-beam { animation: orbitGlow 9s linear infinite; }
+    .orbit-head { animation: orbitHead 9s linear infinite; }
+    .orbit-tail { animation: orbitTail 9s linear infinite; }
+    .sheen { opacity: 0; animation: sheenSweep 7.2s ease-in-out infinite; }
+    .wave-anim { animation: waveShift 10s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .drift-a, .drift-b, .twinkle, .float-crystal, .facet-flash, .orbit-beam, .orbit-head, .orbit-tail, .sheen, .wave-anim {
+        animation: none !important;
+      }
+      .sheen { opacity: 0 !important; }
+    }
+    
+  </style>
+  <defs>
+    <clipPath id="paClip"><rect x="2" y="2" width="412" height="214" rx="22"/></clipPath>
+    <linearGradient id="paBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="55%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+    <linearGradient id="barSpectrum" gradientUnits="userSpaceOnUse" x1="0" y1="184" x2="0" y2="122">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="32%" stop-color="#00f5ff"/>
+      <stop offset="66%" stop-color="#a855f7"/>
+      <stop offset="88%" stop-color="#ff2e93"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+    <radialGradient id="paAur" cx="15%" cy="35%" r="80%">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0d1329" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paTopHi" gradientUnits="userSpaceOnUse" x1="26.0" y1="3.5" x2="390.0" y2="3.5"><stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="50%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="412" height="214" rx="22" fill="#0d1329"/>
+  <g clip-path="url(#paClip)">
+    <rect x="2" y="2" width="412" height="214" fill="url(#paAur)"/>
+    <rect x="26.0" y="3.5" width="364.0" height="1.6" rx="0.8" fill="url(#paTopHi)"/>
+  </g>
+  <rect x="2" y="2" width="412" height="214" rx="22" fill="none" stroke="url(#paBorder)" stroke-width="1.8"/>
+  <text x="20" y="31" class="mono" font-size="10.6" font-weight="800" letter-spacing="1.2" fill="#4ff9ff">✦  GITHUB PULSE · ROLLING YEAR</text>
+  <path d="M 390.0 21.2 Q 390.5 26.5 395.8 27.0 Q 390.5 27.5 390.0 32.8 Q 389.5 27.5 384.2 27.0 Q 389.5 26.5 390.0 21.2 Z" fill="#00f5ff" opacity="0.9"/>
+  <rect x="20" y="46" width="118" height="48" rx="13" fill="#111a36" fill-opacity="0.84" stroke="#00f5ff" stroke-width="1.3"/><text x="31" y="63" class="mono" font-size="8.8" font-weight="800" letter-spacing="0.4" fill="#4ff9ff">CONTRIBUTIONS</text><text x="31" y="84" class="sans" font-size="20" font-weight="800" fill="#f8fbff">148</text><rect x="149" y="46" width="118" height="48" rx="13" fill="#111a36" fill-opacity="0.84" stroke="#ff2e93" stroke-width="1.3"/><text x="160" y="63" class="mono" font-size="8.8" font-weight="800" letter-spacing="0.4" fill="#ff85c8">ORIGINAL REPOS</text><text x="160" y="84" class="sans" font-size="20" font-weight="800" fill="#f8fbff">7</text><rect x="278" y="46" width="118" height="48" rx="13" fill="#111a36" fill-opacity="0.84" stroke="#ffd166" stroke-width="1.3"/><text x="289" y="63" class="mono" font-size="8.8" font-weight="800" letter-spacing="0.4" fill="#ffd97d">BUSIEST DAY</text><text x="289" y="84" class="sans" font-size="20" font-weight="800" fill="#f8fbff">22</text>
+  <line x1="20" y1="184" x2="396" y2="184" stroke="#1d2847" stroke-width="1.4"/><rect x="25.0" y="167.1" width="19.0" height="16.9" rx="5" fill="url(#barSpectrum)"/><rect x="27.8" y="169.3" width="13.4" height="5.9" rx="2.5" fill="#ffffff" opacity="0.32"/><text x="34.5" y="162.9" text-anchor="middle" class="mono" font-size="8.8" font-weight="800" fill="#f8fbff">9</text><text x="34.5" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">D'25</text><polygon points="63.4,178.0 67.4,182.0 63.4,186.0 59.4,182.0" fill="#475a8a" opacity="0.58"/><text x="63.4" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Jan</text><rect x="82.8" y="171.4" width="19.0" height="12.6" rx="5" fill="url(#barSpectrum)"/><rect x="85.6" y="173.6" width="13.4" height="4.4" rx="2.5" fill="#ffffff" opacity="0.32"/><text x="92.3" y="167.2" text-anchor="middle" class="mono" font-size="8.8" font-weight="800" fill="#f8fbff">5</text><text x="92.3" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Feb</text><polygon points="121.2,178.0 125.2,182.0 121.2,186.0 117.2,182.0" fill="#475a8a" opacity="0.58"/><text x="121.2" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Mar</text><rect x="140.7" y="160.8" width="19.0" height="23.2" rx="5" fill="url(#barSpectrum)"/><rect x="143.5" y="163.0" width="13.4" height="8.1" rx="2.5" fill="#ffffff" opacity="0.32"/><text x="150.2" y="156.6" text-anchor="middle" class="mono" font-size="8.8" font-weight="800" fill="#f8fbff">17</text><text x="150.2" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Apr</text><rect x="169.6" y="166.2" width="19.0" height="17.8" rx="5" fill="url(#barSpectrum)"/><rect x="172.4" y="168.4" width="13.4" height="6.2" rx="2.5" fill="#ffffff" opacity="0.32"/><text x="179.1" y="162.0" text-anchor="middle" class="mono" font-size="8.8" font-weight="800" fill="#f8fbff">10</text><text x="179.1" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">May</text><polygon points="208.0,178.0 212.0,182.0 208.0,186.0 204.0,182.0" fill="#475a8a" opacity="0.58"/><text x="208.0" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Jun</text><polygon points="236.9,178.0 240.9,182.0 236.9,186.0 232.9,182.0" fill="#475a8a" opacity="0.58"/><text x="236.9" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Jul</text><polygon points="265.8,178.0 269.8,182.0 265.8,186.0 261.8,182.0" fill="#475a8a" opacity="0.58"/><text x="265.8" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Aug</text><rect x="285.3" y="174.0" width="19.0" height="10.0" rx="5" fill="url(#barSpectrum)"/><rect x="288.1" y="176.2" width="13.4" height="3.5" rx="2.5" fill="#ffffff" opacity="0.32"/><text x="294.8" y="169.8" text-anchor="middle" class="mono" font-size="8.8" font-weight="800" fill="#f8fbff">1</text><text x="294.8" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Sep</text><rect x="314.2" y="126.0" width="19.0" height="58.0" rx="5" fill="url(#barSpectrum)"/><rect x="317.0" y="128.2" width="13.4" height="13.0" rx="2.5" fill="#ffffff" opacity="0.32"/><text x="323.7" y="121.8" text-anchor="middle" class="mono" font-size="8.8" font-weight="800" fill="#f8fbff">106</text><text x="323.7" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Oct</text><polygon points="352.6,178.0 356.6,182.0 352.6,186.0 348.6,182.0" fill="#475a8a" opacity="0.58"/><text x="352.6" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Nov</text><polygon points="381.5,178.0 385.5,182.0 381.5,186.0 377.5,182.0" fill="#475a8a" opacity="0.58"/><text x="381.5" y="201.0" text-anchor="middle" class="mono" font-size="8.4" font-weight="600" fill="#9aa9ce">Dec</text>
+
+</svg>
