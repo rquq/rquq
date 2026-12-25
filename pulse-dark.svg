@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 174" width="840" height="174" role="img" aria-label="GitHub activity: 150 contributions, 7 original repos, busiest day 22">
+  <title>GitHub activity: 150 contributions, 7 original repos, busiest day 22</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <defs>
+    <clipPath id="langClip">
+      <rect x="564" y="62" width="250" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.75" y="0.75" width="838.5" height="172.5" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Left: Rolling year activity -->
+  <text x="26" y="30" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#8b949e">CONTRIBUTIONS · PAST YEAR</text>
+  <text x="26" y="54" class="sans" font-size="12.5" fill="#8b949e">
+    <tspan font-weight="700" font-size="14" fill="#e6edf3">150</tspan>
+    <tspan dx="4">contributions</tspan>
+    <tspan dx="12" fill="#8b949e" opacity="0.6">·</tspan>
+    <tspan dx="12" font-weight="700" font-size="14" fill="#e6edf3">7</tspan>
+    <tspan dx="4">original repos</tspan>
+    <tspan dx="12" fill="#8b949e" opacity="0.6">·</tspan>
+    <tspan dx="12" font-weight="700" font-size="14" fill="#e6edf3">22</tspan>
+    <tspan dx="4">busiest day</tspan>
+  </text>
+  <line x1="26" y1="140" x2="522" y2="140" stroke="#30363d" stroke-width="1"/><rect x="34.1" y="135.2" width="22.0" height="4.8" rx="2.5" fill="#39d353"/><text x="45.1" y="130.7" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#c9d1d9">9</text><text x="45.1" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">D'25</text><rect x="76.2" y="137.5" width="14.0" height="2.5" rx="1" fill="#30363d"/><text x="83.2" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Jan</text><rect x="110.4" y="136.0" width="22.0" height="4.0" rx="2.5" fill="#39d353"/><text x="121.4" y="131.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#c9d1d9">5</text><text x="121.4" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Feb</text><rect x="152.5" y="137.5" width="14.0" height="2.5" rx="1" fill="#30363d"/><text x="159.5" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Mar</text><rect x="186.7" y="131.0" width="22.0" height="9.0" rx="2.5" fill="#39d353"/><text x="197.7" y="126.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#c9d1d9">17</text><text x="197.7" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Apr</text><rect x="224.8" y="134.7" width="22.0" height="5.3" rx="2.5" fill="#39d353"/><text x="235.8" y="130.2" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#c9d1d9">10</text><text x="235.8" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">May</text><rect x="267.0" y="137.5" width="14.0" height="2.5" rx="1" fill="#30363d"/><text x="274.0" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Jun</text><rect x="305.2" y="137.5" width="14.0" height="2.5" rx="1" fill="#30363d"/><text x="312.2" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Jul</text><rect x="343.3" y="137.5" width="14.0" height="2.5" rx="1" fill="#30363d"/><text x="350.3" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Aug</text><rect x="377.5" y="136.0" width="22.0" height="4.0" rx="2.5" fill="#39d353"/><text x="388.5" y="131.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#c9d1d9">1</text><text x="388.5" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Sep</text><rect x="415.6" y="84.0" width="22.0" height="56.0" rx="2.5" fill="#39d353"/><text x="426.6" y="79.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#c9d1d9">106</text><text x="426.6" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Oct</text><rect x="457.8" y="137.5" width="14.0" height="2.5" rx="1" fill="#30363d"/><text x="464.8" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Nov</text><rect x="491.9" y="136.0" width="22.0" height="4.0" rx="2.5" fill="#39d353"/><text x="502.9" y="131.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#c9d1d9">2</text><text x="502.9" y="156.0" text-anchor="middle" class="mono" font-size="9" font-weight="400" fill="#8b949e">Dec</text>
+
+  <!-- Subtle divider -->
+  <line x1="542" y1="22" x2="542" y2="152" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Right: Languages -->
+  <text x="564" y="30" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#8b949e">LANGUAGES</text>
+  <text x="564" y="49" class="sans" font-size="11.5" fill="#8b949e">Original non-archived public repos</text>
+  <rect x="564" y="62" width="250" height="10" rx="5" fill="#21262d"/>
+  <g clip-path="url(#langClip)">
+    <rect x="564.0" y="62" width="219.8" height="10" fill="#3572A5"/><rect x="783.8" y="62" width="24.2" height="10" fill="#DA5B0B"/><rect x="808.0" y="62" width="6.0" height="10" fill="#8b949e"/>
+  </g>
+  <circle cx="568.5" cy="94" r="4" fill="#3572A5"/><text x="579" y="98" class="sans" font-size="12" font-weight="500" fill="#c9d1d9">Python</text><text x="814" y="98" text-anchor="end" class="mono" font-size="11.5" font-weight="500" fill="#8b949e">89.2%</text><circle cx="568.5" cy="117" r="4" fill="#DA5B0B"/><text x="579" y="121" class="sans" font-size="12" font-weight="500" fill="#c9d1d9">Jupyter Notebook</text><text x="814" y="121" text-anchor="end" class="mono" font-size="11.5" font-weight="500" fill="#8b949e">9.7%</text><circle cx="568.5" cy="140" r="4" fill="#8b949e"/><text x="579" y="144" class="sans" font-size="12" font-weight="500" fill="#c9d1d9">Other</text><text x="814" y="144" text-anchor="end" class="mono" font-size="11.5" font-weight="500" fill="#8b949e">1.1%</text>
+
+</svg>
