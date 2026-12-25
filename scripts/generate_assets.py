@@ -259,7 +259,7 @@ def build_header(theme_name: str) -> str:
   <text x="31" y="74" class="sans" font-size="14" font-weight="400" fill="{t['text_secondary']}">CS Honors · University of Information Technology — VNUHCM</text>
   <text x="31" y="95" class="mono" font-size="12" font-weight="500" fill="{t['text_muted']}">@rquq · Ho Chi Minh City</text>
 
-  <text x="{w-28}" y="62" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="{t['accent']}">NLP · ML · Algorithms</text>
+  <text x="{w-28}" y="62" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="{t['accent']}">NLP · CV · GANs · Algorithms</text>
 """
     return svg_wrap(w, h, body, "Dương Đăng Quang (@rquq) — CS Honors, UIT VNUHCM")
 

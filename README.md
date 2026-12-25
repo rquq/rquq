@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" /><img alt="Dương Đăng Quang (@rquq) — CS Honors, UIT VNUHCM" src="./assets/header-dark.svg" width="100%" /></picture>
 
-Undergraduate in Computer Science (Honors) at UIT — VNUHCM, focusing on natural language processing, machine learning, and competitive programming.
+Undergraduate in Computer Science (Honors) at UIT — VNUHCM, focusing on ML (NLP, CV, GANs) and competitive programming.
 
 ### Honors & Education
 
@@ -9,11 +9,9 @@ Undergraduate in Computer Science (Honors) at UIT — VNUHCM, focusing on natura
 - **University of Information Technology — VNUHCM:** Undergraduate, Computer Science (Honors), 2025–2028.
 - **Ly Tu Trong High School for the Gifted (Can Tho):** 2022–2025.
 
-### Selected Projects
+### Featured Project
 
 - **[GECC_VLSP_26](https://github.com/rquq/GECC_VLSP_26)** — Hierarchical LoRA ensemble (Qwen2.5-7B, Sailor-7B, Mistral-7B; 1:1:2 soft voting) with a separate Qwen2.5-7B corrector for Vietnamese grammatical error correction. (`Python`, `PyTorch`, `Hugging Face`)
-- **[tower-defense-2d-pygame](https://github.com/rquq/tower-defense-2d-pygame)** — 2D tactical tower defense with adjacency buffs, elemental gems, spatial hashing, BFS pathing, and object-pooled particles (60 FPS at 1080p). (`Python`, `Pygame`)
-- **[CryptoHackOrgSolutions](https://github.com/rquq/CryptoHackOrgSolutions)** — Solutions across General, Mathematics, Symmetric Ciphers, RSA, and Diffie-Hellman. (`Python`, `Jupyter`)
 
 ### Tech Stack
 
